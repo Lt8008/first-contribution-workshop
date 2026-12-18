@@ -35,6 +35,7 @@ The objective of this exercise is to learn the basics of Git and GitHub by makin
 
 | mdadem33   | [@mdadem33](https://github.com/mdadem33)     |
 
+| laghoubsarah-ship-it | [@laghoubsarah-ship-it](https://github.com/laghoubsarah-ship-it) |
 ## Resources
 
 - [Git Documentation](https://git-scm.com/doc)
