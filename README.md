@@ -30,6 +30,7 @@ The objective of this exercise is to learn the basics of Git and GitHub by makin
 |------|----------------|
 | Your name | [@username](https://github.com/username) |
 | hocineMK03 | [@hocineMK03](https://github.com/hocineMK03) |
+| hocineMK03 | [@hocineMK03](https://github.com/hocineMK03) |
 ## Resources
 
 - [Git Documentation](https://git-scm.com/doc)
